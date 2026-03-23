@@ -1,0 +1,19 @@
+[
+  {
+    "task_index": 0,
+    "problem_idx": 3,
+    "task_name": "Longest Substring Without Repeating Characters",
+    "model": "claude-sonnet-4-5",
+    "benchmark_runs": 5,
+    "perf_threshold_multiplier": 2.0,
+    "benchmark_method": "lengthOfLongestSubstring",
+    "benchmark_args_repr": "('M1kCixrcvS',)",
+    "canonical_ms_mean": 0.0051,
+    "llm_ms_mean": 0.004583,
+    "tests_passed": true,
+    "performance_within_threshold": true,
+    "accepted": true,
+    "attempts": 1,
+    "last_error": null
+  }
+]

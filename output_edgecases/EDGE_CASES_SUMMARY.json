@@ -1,0 +1,111 @@
+{
+  "generated_at_utc": "2026-03-23T00:46:42Z",
+  "model": "claude-sonnet-4-5",
+  "dataset_task_sample": "Longest Substring Without Repeating Characters",
+  "totals": {
+    "edge_tests_run": 8,
+    "edge_tests_checks_passed": 8,
+    "edge_tests_checks_failed": 0,
+    "pipeline_accepted_count": 3,
+    "pipeline_rejected_count": 5
+  },
+  "artifacts_note": "Each scenario run writes a subfolder under output_edgecases/ containing benchmark_results.json and optimized_task_0.py. This file is the aggregate summary only.",
+  "tests": [
+    {
+      "id": 1,
+      "title": "Force test failure (code swapped)",
+      "pipeline_accepted": false,
+      "edge_checks_ok": true,
+      "failed_checks": [],
+      "output_dir": "/Users/sindhuras/Desktop/Siemens/llm-benchmark_task/output_edgecases/test_1_force_test_failure",
+      "files_in_dir": [
+        "benchmark_results.json",
+        "optimized_task_0.py"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Performance regression (tight threshold)",
+      "pipeline_accepted": false,
+      "edge_checks_ok": true,
+      "failed_checks": [],
+      "output_dir": "/Users/sindhuras/Desktop/Siemens/llm-benchmark_task/output_edgecases/test_2_perf_regression",
+      "files_in_dir": [
+        "benchmark_results.json",
+        "optimized_task_0.py"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Invalid API key",
+      "pipeline_accepted": false,
+      "edge_checks_ok": true,
+      "failed_checks": [],
+      "output_dir": "/Users/sindhuras/Desktop/Siemens/llm-benchmark_task/output_edgecases/test_3_invalid_api_key",
+      "files_in_dir": [
+        "benchmark_results.json",
+        "optimized_task_0.py"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Retry mechanism (extraction fails 2\u00d7)",
+      "pipeline_accepted": true,
+      "edge_checks_ok": true,
+      "failed_checks": [],
+      "output_dir": "/Users/sindhuras/Desktop/Siemens/llm-benchmark_task/output_edgecases/test_4_retry_mechanism",
+      "files_in_dir": [
+        "benchmark_results.json",
+        "optimized_task_0.py"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Missing small_test_cases",
+      "pipeline_accepted": true,
+      "edge_checks_ok": true,
+      "failed_checks": [],
+      "output_dir": "/Users/sindhuras/Desktop/Siemens/llm-benchmark_task/output_edgecases/test_5_missing_small_tests",
+      "files_in_dir": [
+        "benchmark_results.json",
+        "optimized_task_0.py"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Missing test_case_generator",
+      "pipeline_accepted": true,
+      "edge_checks_ok": true,
+      "failed_checks": [],
+      "output_dir": "/Users/sindhuras/Desktop/Siemens/llm-benchmark_task/output_edgecases/test_6_missing_generator",
+      "files_in_dir": [
+        "benchmark_results.json",
+        "optimized_task_0.py"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Code extraction failure (prose response)",
+      "pipeline_accepted": false,
+      "edge_checks_ok": true,
+      "failed_checks": [],
+      "output_dir": "/Users/sindhuras/Desktop/Siemens/llm-benchmark_task/output_edgecases/test_7_extraction_failure",
+      "files_in_dir": [
+        "benchmark_results.json",
+        "optimized_task_0.py"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "All retries exhausted",
+      "pipeline_accepted": false,
+      "edge_checks_ok": true,
+      "failed_checks": [],
+      "output_dir": "/Users/sindhuras/Desktop/Siemens/llm-benchmark_task/output_edgecases/test_8_all_retries_exhausted",
+      "files_in_dir": [
+        "benchmark_results.json",
+        "optimized_task_0.py"
+      ]
+    }
+  ]
+}
